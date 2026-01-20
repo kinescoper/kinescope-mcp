@@ -1,0 +1,13 @@
+.git
+.gitignore
+*.md
+!README.md
+.env
+.env.local
+*.log
+vendor/
+kinescope-mcp-server
+*.test
+.DS_Store
+.idea
+.vscode

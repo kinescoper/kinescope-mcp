@@ -212,6 +212,10 @@ kinescope_analytics_custom({
 
 MIT
 
+
+## Lobehub 
+
+[![MCP Badge](https://lobehub.com/badge/mcp/kinescope-kinescope-mcp)](https://lobehub.com/mcp/kinescope-kinescope-mcp)
 ## Links
 
 - [Kinescope API Documentation](https://documenter.getpostman.com/view/10589901/TVCcXpNM)
